@@ -1,0 +1,6 @@
+{
+  "name": "Xpress Interiors",
+  "description": "Residential and commercial interior design and turnkey contracting studio in Kengeri, Bengaluru — space planning, modular kitchens, custom joinery, false ceilings, and civil fit-out.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
